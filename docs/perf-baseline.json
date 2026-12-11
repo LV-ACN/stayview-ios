@@ -1,5 +1,5 @@
 {
-  "note": "Thresholds are targets. 'previous' is a pre-redesign measurement, not a result of this lab.",
+  "note": "Thresholds are targets. 'previous' is a pre-redesign measurement, not a result of this lab. If xcodebuild reports No baseline average but prints an average, the report uses that printed number. A missing XCTest baseline is not itself a product failure.",
   "thresholds": {
     "launchSeconds": 1.5,
     "scrollHitchRatioMsPerS": 5

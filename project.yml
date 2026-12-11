@@ -13,18 +13,32 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         SWIFT_VERSION: "5.9"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
   StayViewTests:
     type: bundle.unit-test
     platform: iOS
     sources: [StayViewTests]
     dependencies: [{ target: StayView }]
-    settings: { base: { GENERATE_INFOPLIST_FILE: YES } }
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
   StayViewUITests:
     type: bundle.ui-testing
     platform: iOS
     sources: [StayViewUITests]
     dependencies: [{ target: StayView }]
-    settings: { base: { GENERATE_INFOPLIST_FILE: YES, TEST_TARGET_NAME: StayView } }
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: StayView
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
 schemes:
   StayView:
     build: { targets: { StayView: all } }
