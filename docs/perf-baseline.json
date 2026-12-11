@@ -1,0 +1,11 @@
+{
+  "note": "Thresholds are targets. 'previous' is a pre-redesign measurement, not a result of this lab.",
+  "thresholds": {
+    "launchSeconds": 1.5,
+    "scrollHitchRatioMsPerS": 5
+  },
+  "previous": {
+    "launchSeconds": 0.9,
+    "scrollHitchRatioMsPerS": 2.1
+  }
+}

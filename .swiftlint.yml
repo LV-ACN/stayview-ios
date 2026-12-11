@@ -1,0 +1,3 @@
+included: [StayView, StayViewTests, StayViewUITests]
+opt_in_rules: [force_unwrapping]
+line_length: 140

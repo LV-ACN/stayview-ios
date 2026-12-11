@@ -1,0 +1,8 @@
+DerivedData/
+build/
+*.xcodeproj/
+xcuserdata/
+*.xcuserstate
+.env
+.venv/
+docs/gates.txt

@@ -1,0 +1,11 @@
+---
+description: SwiftUI structure and accessibility for StayView
+globs: ["StayView/**/*.swift"]
+alwaysApply: false
+---
+# SwiftUI conventions
+- One view per file under StayView/Features/<Feature>/.
+- Views take models as `let` properties; no networking inside views.
+- Every tappable element has an accessibilityIdentifier.
+- Add a #Preview for new views.
+- Tests live in StayViewTests/ (logic) and StayViewUITests/ (screens).

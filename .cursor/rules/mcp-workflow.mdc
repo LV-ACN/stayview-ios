@@ -1,0 +1,9 @@
+---
+description: Fetch Jira and Figma before planning or implementing StayView work
+alwaysApply: true
+---
+# MCP workflow
+- Read docs/workshop-config.json. Do not edit it.
+- Fetch the Jira issue and Figma frame (Atlassian / Figma MCP) before planning or implementing.
+- No-MCP path: use only the files in docs/jira_figma_artifacts/ and do not call MCP.
+- The evidence report names the MCP tools used, or marks them not used.

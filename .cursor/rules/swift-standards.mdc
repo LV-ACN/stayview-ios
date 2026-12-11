@@ -1,0 +1,9 @@
+---
+description: Swift language standards for StayView
+globs: ["**/*.swift"]
+alwaysApply: false
+---
+# Swift standards
+- No force unwraps (`!`) or `try!` outside tests.
+- Explicit access control on types used across files.
+- Build with zero warnings.
